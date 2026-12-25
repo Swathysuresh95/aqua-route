@@ -5,6 +5,12 @@ KIT · Mobile GIS course project · 2026
 
 [Open the live application](https://aquaroute-karlsruhe.web.app/)
 
+## Germany web prototype
+
+[Open AquaRoute Germany](https://aquaroute-germany.web.app/) · [Karlsruhe climate and walking pilot](https://aquaroute-germany.web.app/climate)
+
+A separate, AI-assisted extension of the original project supports manual city exploration across Germany, community-mapped water access and refill/accessibility tags, and browser-local bookmarks. An experimental Karlsruhe pilot combines an OpenStreetMap walking network with a historical Landsat surface-temperature snapshot. It does not establish current water availability, water safety or heat-optimal navigation. The original Flutter source and Karlsruhe deployment remain unchanged.
+
 ## Overview
 
 AquaRoute is a Flutter-based mobile GIS application for exploring water-related locations in Karlsruhe, Germany. It connects location-aware maps with personalised hydration and blue-space walking concepts, illustrating how geospatial information can support everyday environmental awareness and wellbeing.
