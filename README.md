@@ -1,17 +1,66 @@
-# aqua_route
+# AquaRoute Karlsruhe
 
-A new Flutter project.
+**Mobile GIS for hydration and blue-space wellness walks**  
+KIT · Mobile GIS course project · 2026
 
-## Getting Started
+[Open the live application](https://aquaroute-karlsruhe.web.app/)
 
-This project is a starting point for a Flutter application.
+## Overview
 
-A few resources to get you started if this is your first Flutter project:
+AquaRoute is a Flutter-based mobile GIS application for exploring water-related locations in Karlsruhe, Germany. It connects location-aware maps with personalised hydration and blue-space walking concepts, illustrating how geospatial information can support everyday environmental awareness and wellbeing.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## What the project demonstrates
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Interactive mapping of water-related places and urban blue spaces.
+- Location-aware exploration and navigation support.
+- Integration of geospatial data and an accessible cross-platform interface.
+- Deployment as a browser-accessible Flutter web application.
+
+The project relates to SDG 6 (Clean Water and Sanitation), SDG 3 (Good Health and Well-being) and SDG 11 (Sustainable Cities and Communities).
+
+## Technical stack
+
+| Component | Technology |
+| --- | --- |
+| Application | Flutter / Dart |
+| Interactive maps | flutter_map and latlong2 |
+| Location services | geolocator |
+| Network requests | http |
+| External links | url_launcher |
+| Web hosting | Firebase Hosting |
+
+## Conceptual workflow
+
+1. User explores the map and relevant water-related locations.
+2. Location services support context-aware interaction.
+3. The application presents locations and navigation information through a map interface.
+
+## Running locally
+
+The repository's Dart SDK constraint is specified in `pubspec.yaml`; use a compatible Flutter installation with web support.
+
+```bash
+git clone https://github.com/Swathysuresh95/aqua-route.git
+cd aqua-route
+flutter pub get
+flutter run -d chrome
+```
+
+The deployed web application is the quickest way to explore the project. Local setup may require browser permissions and current dependencies. For Flutter installation, refer to the [official documentation](https://docs.flutter.dev/).
+
+## Repository structure
+
+- `lib/` — Flutter application code
+- `web/` — web-specific application files
+- `test/` — test files
+- `pubspec.yaml` — project configuration and dependencies
+- `firebase.json` — hosting configuration
+
+## Scope and limitations
+
+This is an academic Mobile GIS project, not a medical or drinking-water safety advisory. Water-location data and routes may change, and the availability or suitability of specific water sources should be verified before use.
+
+## Project profile
+
+Swathy Suresh | Karlsruhe Institute of Technology (KIT)  
+[Research portfolio](https://swathy-suresh-portfolio.cabledmulberry32.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/swathy-suresh-8179b0165/)
