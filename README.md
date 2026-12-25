@@ -63,4 +63,4 @@ This is an academic Mobile GIS project, not a medical or drinking-water safety a
 ## Project profile
 
 Swathy Suresh | Karlsruhe Institute of Technology (KIT)  
-[Research portfolio](https://swathy-suresh-portfolio.cabledmulberry32.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/swathy-suresh-8179b0165/)
+[Research portfolio](https://swathy-suresh-portfolio.web.app/) · [LinkedIn](https://www.linkedin.com/in/swathy-suresh-8179b0165/)
