@@ -7,9 +7,9 @@ KIT · Mobile GIS course project · 2026
 
 ## Germany web prototype
 
-[Open AquaRoute Germany](https://aquaroute-germany.web.app/) · [Karlsruhe climate and walking pilot](https://aquaroute-germany.web.app/climate)
+[Open AquaRoute Germany](https://aquaroute-germany.web.app/) · [Germany climate and walking map](https://aquaroute-germany.web.app/climate)
 
-A separate, AI-assisted extension of the original project supports manual city exploration across Germany, community-mapped water access and refill/accessibility tags, and browser-local bookmarks. An experimental Karlsruhe pilot combines an OpenStreetMap walking network with a historical Landsat surface-temperature snapshot. It does not establish current water availability, water safety or heat-optimal navigation. The original Flutter source and Karlsruhe deployment remain unchanged.
+A separate, AI-assisted extension of the original project supports manual city exploration across Germany, community-mapped water access and refill/accessibility tags, and browser-local bookmarks. The cinematic interface includes current DWD station weather, weather animations, estimated day/night and sunlight, German holiday icons, moon phases, cloud-based stargazing forecasts and a dated meteor-shower calendar. The Germany-wide experimental climate map displays historical MODIS land-surface temperature; a separate Karlsruhe pilot combines an OpenStreetMap walking network with historical Landsat surface temperature. These features do not establish drinking-water availability or safety, heat-optimal navigation, or guaranteed astronomical visibility. The original Flutter source and Karlsruhe deployment remain unchanged.
 
 ## Overview
 
